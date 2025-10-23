@@ -1,0 +1,16 @@
+name = "cf-ai-3d-component-generator"
+main = "src/worker.js"
+compatibility_date = "2024-01-15"
+
+[ai]
+binding = "AI"
+
+[[ai.models]]
+binding = "LLAMA"
+model_name = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+
+[vars]
+ENVIRONMENT = "production"
+
+[env.development]
+vars = { ENVIRONMENT = "development" }

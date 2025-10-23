@@ -1,0 +1,23 @@
+{
+  "name": "cf_ai_3d_component_generator",
+  "version": "1.0.0",
+  "description": "AI-powered 3D component generator using Cloudflare Workers AI with Llama 3.3 and Three.js",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "pages:dev": "wrangler pages dev",
+    "pages:deploy": "wrangler pages deploy",
+    "build": "npm run build:worker && npm run build:pages",
+    "build:worker": "wrangler deploy --dry-run",
+    "build:pages": "cd pages && npm run build",
+    "install:all": "npm install && cd pages && npm install && cd .."
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20231218.0",
+    "wrangler": "^3.0.0"
+  },
+  "dependencies": {
+    "zod": "^3.22.0"
+  }
+}

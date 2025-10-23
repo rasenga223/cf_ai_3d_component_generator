@@ -1,0 +1,102 @@
+.examples-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.examples-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  color: #888;
+}
+
+.examples-header h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.examples-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.example-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 1rem;
+  transition: all 0.2s ease;
+}
+
+.example-item:hover {
+  background: #252525;
+  border-color: #444;
+}
+
+.example-content {
+  flex: 1;
+}
+
+.example-content h4 {
+  color: #e5e5e5;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.example-content p {
+  color: #aaa;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  margin-bottom: 0.5rem;
+}
+
+.example-meta {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.example-type,
+.example-complexity,
+.example-style {
+  background: #3a3a3a;
+  color: #aaa;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.example-complexity {
+  background: #4a3a2a;
+  color: #ccaa88;
+}
+
+.example-style {
+  background: #3a3a4a;
+  color: #aaaacc;
+}
+
+.use-example-button {
+  background: #3a3a3a;
+  border: 1px solid #555;
+  color: #aaa;
+  padding: 0.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-left: 0.75rem;
+}
+
+.use-example-button:hover {
+  background: #4a4a4a;
+  color: #ccc;
+}
